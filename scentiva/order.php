@@ -1,4 +1,3 @@
-
 <?php
 
 $spreadsheetAPI = "https://script.google.com/macros/s/AKfycbyaFS4tTWGz24KYNRB_1oxniZEolAnEbRk9J78FEYILEqte7kR1yJF197bOje-LoYLZpw/exec";
@@ -76,7 +75,7 @@ $priceData = json_encode(
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
@@ -410,7 +409,7 @@ $priceData = json_encode(
 
                         <button type="button" class="btn-close"
                             data-bs-dismiss="offcanvas"
-                            aria-label="Close"></button>
+                            aria-label="Tutup"></button>
 
                     </div>
 
@@ -452,15 +451,15 @@ $priceData = json_encode(
         <div class="container">
 
             <p class="section-label text-uppercase">
-                Your Fragrance Selection
+                Pilihan Aroma Anda
             </p>
 
             <h1 class="text-uppercase mt-3 mb-3">
-                Place Your Order
+                Buat Pesanan
             </h1>
 
             <p>
-                Choose your favorite scents and create your own collection.
+                Pilih aroma favorit Anda dan buat koleksi parfum sendiri.
             </p>
 
         </div>
@@ -482,7 +481,7 @@ $priceData = json_encode(
 
                             <!-- CUSTOMER INFORMATION -->
                             <h3 class="section-title">
-                                Customer Information
+                                Informasi Pelanggan
                             </h3>
 
                             <div class="row g-3">
@@ -490,13 +489,13 @@ $priceData = json_encode(
                                 <div class="col-md-6">
 
                                     <label class="form-label">
-                                        Full Name
+                                        Nama Lengkap
                                     </label>
 
                                     <input type="text"
                                         class="form-control"
                                         id="customerName"
-                                        placeholder="Enter your full name"
+                                        placeholder="Masukkan nama lengkap Anda"
                                         required>
 
                                 </div>
@@ -504,7 +503,7 @@ $priceData = json_encode(
                                 <div class="col-md-6">
 
                                     <label class="form-label">
-                                        WhatsApp Number
+                                        Nomor WhatsApp
                                     </label>
 
                                     <input type="tel"
@@ -516,11 +515,11 @@ $priceData = json_encode(
                                         minlength="10"
                                         maxlength="15"
                                         oninput="this.value = this.value.replace(/[^0-9]/g, '')"
-                                        title="Enter a WhatsApp number using 10-15 digits only"
+                                        title="Masukkan nomor WhatsApp yang terdiri dari 10–15 digit saja"
                                         required>
 
                                     <small class="text-muted">
-                                        Enter numbers only (10-15 digits).
+                                        Masukkan angka saja (10–15 digit).
                                     </small>
 
                                 </div>
@@ -528,14 +527,14 @@ $priceData = json_encode(
                                 <div class="col-12">
 
                                     <label class="form-label">
-                                        Delivery Address
+                                        Alamat Pengiriman
                                     </label>
 
                                     <textarea
                                         class="form-control"
                                         id="customerAddress"
                                         rows="3"
-                                        placeholder="Enter your complete delivery address"
+                                        placeholder="Masukkan alamat pengiriman lengkap"
                                         required></textarea>
 
                                 </div>
@@ -546,7 +545,7 @@ $priceData = json_encode(
 
                             <!-- PRODUCT SELECTION -->
                             <h3 class="section-title">
-                                Your Perfume Selection
+                                Pilihan Parfum Anda
                             </h3>
 
                             <div id="productList"></div>
@@ -555,7 +554,7 @@ $priceData = json_encode(
                                 class="btn-add"
                                 id="addProduct">
 
-                                + Add Another Perfume
+                                + Tambah Parfum Lain
 
                             </button>
 
@@ -563,7 +562,7 @@ $priceData = json_encode(
 
                             <!-- PAYMENT -->
                             <h3 class="section-title">
-                                Payment Information
+                                Informasi Pembayaran
                             </h3>
 
                             <div class="row">
@@ -571,7 +570,7 @@ $priceData = json_encode(
                                 <div class="col-md-6">
 
                                     <label class="form-label">
-                                        Payment Method
+                                        Metode Pembayaran
                                     </label>
 
                                     <select class="form-select"
@@ -579,19 +578,19 @@ $priceData = json_encode(
                                         required>
 
                                         <option value="" selected disabled hidden>
-                                            Choose payment method
+                                            Pilih metode pembayaran
                                         </option>
 
                                         <option value="Bank Transfer">
-                                            Bank Transfer
+                                            Transfer Bank
                                         </option>
 
                                         <option value="E-Wallet">
-                                            E-Wallet
+                                            Dompet Digital
                                         </option>
 
                                         <option value="COD">
-                                            Cash on Delivery (COD)
+                                            Bayar di Tempat (COD)
                                         </option>
 
                                     </select>
@@ -608,11 +607,11 @@ $priceData = json_encode(
                                     <div>
 
                                         <h6 class="mb-1">
-                                            Total Payment
+                                            Total Pembayaran
                                         </h6>
 
                                         <small class="text-muted">
-                                            Total price of all selected perfumes
+                                            Total harga seluruh parfum yang dipilih
                                         </small>
 
                                     </div>
@@ -627,7 +626,7 @@ $priceData = json_encode(
 
                             <!-- SUBMIT -->
                             <button type="submit" class="btn-order">
-                                Place Order
+                                Buat Pesanan
                             </button>
 
                         </form>
@@ -638,19 +637,18 @@ $priceData = json_encode(
                             <div class="success-icon">✓</div>
 
                             <h4>
-                                Your Order Has Been Successfully Placed!
+                                Pesanan Anda Berhasil Dibuat!
                             </h4>
 
                             <p>
-                                Thank you for choosing SCENTIVA.
-                                We will contact you soon!
+                                Terima kasih telah memilih SCENTIVA. Kami akan segera menghubungi Anda!
                             </p>
 
                             <button type="button"
                                 class="btn-order"
                                 id="okButton">
 
-                                OK
+                                OKE
 
                             </button>
 
@@ -668,7 +666,7 @@ $priceData = json_encode(
 
     <!-- FOOTER -->
     <div class="footer-bottom text-center py-4">
-        <p>© 2026 SCENTIVA. Discover Your Signature Scent.</p>
+        <p>© 2026 SCENTIVA — Discover Your Signature Scent.</p>
     </div>
 
     <!-- JAVASCRIPT -->
@@ -724,13 +722,13 @@ $priceData = json_encode(
                 <div class="d-flex justify-content-between align-items-center mb-3">
 
                     <h5 class="item-heading mb-0">
-                        Perfume ${productCounter}
+                        Parfum ${productCounter}
                     </h5>
 
                     <button type="button"
                         class="btn-remove remove-product">
 
-                        Remove
+                        Hapus
 
                     </button>
 
@@ -741,13 +739,13 @@ $priceData = json_encode(
                     <div class="col-md-6">
 
                         <label class="form-label">
-                            Perfume Name
+                            Nama Parfum
                         </label>
 
                         <select class="form-select perfume-select" required>
 
                             <option value="" selected disabled hidden>
-                                Choose your perfume
+                                Pilih parfum
                             </option>
 
                             ${perfumeOptions()}
@@ -759,13 +757,13 @@ $priceData = json_encode(
                     <div class="col-md-6">
 
                         <label class="form-label">
-                            Perfume Size
+                            Ukuran Parfum
                         </label>
 
                         <select class="form-select size-select" required>
 
                             <option value="" selected disabled hidden>
-                                Choose size
+                                Pilih ukuran
                             </option>
 
                             <option value="30 ml">30 ml</option>
@@ -779,7 +777,7 @@ $priceData = json_encode(
                     <div class="col-md-6">
 
                         <label class="form-label">
-                            Quantity
+                            Jumlah
                         </label>
 
                         <div class="quantity-control">
@@ -870,7 +868,7 @@ $priceData = json_encode(
 
                     } else {
 
-                        alert("At least one perfume must remain in your order.");
+                        alert("Minimal harus ada satu parfum dalam pesanan Anda.");
 
                     }
 
@@ -888,7 +886,7 @@ $priceData = json_encode(
             items.forEach(function(item, index) {
 
                 item.querySelector(".item-heading").textContent =
-                    "Perfume " + (index + 1);
+                    "Parfum " + (index + 1);
 
             });
 
@@ -1007,7 +1005,7 @@ $priceData = json_encode(
                     !paymentMethod
                 ) {
 
-                    alert("Please complete all order information.");
+                    alert("Mohon lengkapi seluruh informasi pesanan.");
 
                     return;
 
@@ -1028,7 +1026,7 @@ $priceData = json_encode(
 
                 submitButton.disabled = true;
 
-                submitButton.textContent = "Processing Order...";
+                submitButton.textContent = "Memproses Pesanan...";
 
                 try {
 
@@ -1061,9 +1059,9 @@ $priceData = json_encode(
 
                     document.getElementById("successMessage")
                         .querySelector("p").textContent =
-                        "Thank you for choosing SCENTIVA. Your order ID is " +
+                        "Terima kasih telah memilih SCENTIVA. ID pesanan Anda adalah " +
                         result.orderId +
-                        ". We will contact you soon!";
+                        ". Kami akan segera menghubungi Anda!";
 
                     document.getElementById("successMessage").scrollIntoView({
 
@@ -1075,19 +1073,19 @@ $priceData = json_encode(
 
                 } catch (error) {
 
-                    alert("Order failed: " + error.message);
+                    alert("Pesanan gagal: " + error.message);
 
                 } finally {
 
                     submitButton.disabled = false;
 
-                    submitButton.textContent = "Place Order";
+                    submitButton.textContent = "Buat Pesanan";
 
                 }
 
             });
 
-        // TOMBOL OK: KEMBALI KE FORM ORDER
+        // TOMBOL OKE: KEMBALI KE FORM ORDER
         document.getElementById("okButton")
             .addEventListener("click", function() {
 
