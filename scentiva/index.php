@@ -1,9 +1,8 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
-    <title>Scentiva - Discover Your Signature Scent</title>
+    <title>Scentiva - Temukan Aroma Khas Dirimu</title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -273,28 +272,26 @@
 
                 <div class="col-lg-6">
                     <p class="section-label text-uppercase">
-                        Discover Your Signature Scent
+                        Temukan Aroma Khas Dirimu
                     </p>
 
                     <h1 class="text-uppercase mt-3 mb-4">
-                        Find The Scent That Defines You
+                        Temukan Aroma yang Mencerminkan Dirimu
                     </h1>
 
                     <p class="mb-4">
-                        A fragrance is more than just a scent.
-                        It is a reflection of your personality,
-                        your memories, and your unique story.
-                        Find the fragrance that feels truly yours with Scentiva.
+                        Sebuah wewangian bukan sekadar aroma.
+                        Wewangian merupakan cerminan kepribadian,
+                        kenangan, dan kisah unik dalam hidupmu.
+                        Temukan aroma yang benar-benar menggambarkan
+                        dirimu bersama Scentiva.
                     </p>
 
-                    <a href="products.php" class="btn btn-scentiva">
-                        Explore Collection
-                    </a>
                 </div>
 
                 <div class="col-lg-6 text-center">
                     <img src="images/banner-image1.jpg"
-                        alt="Scentiva Perfume Collection"
+                        alt="Koleksi Parfum Scentiva"
                         class="hero-image">
                 </div>
 
@@ -309,25 +306,27 @@
 
                 <div class="col-lg-9">
                     <p class="section-label text-uppercase">
-                        About Scentiva
+                        Tentang Scentiva
                     </p>
 
                     <h2 class="text-uppercase mt-3 mb-4">
-                        Every Scent Tells A Story
+                        Setiap Aroma Memiliki Cerita
                     </h2>
 
                     <p>
-                        Scentiva is a perfume destination created for
-                        everyone who wants to express themselves through
-                        fragrance. We believe that every individual has
-                        a unique character, and the right perfume can
-                        become a part of their identity.
+                        Scentiva merupakan tempat pilihan parfum yang
+                        diciptakan untuk siapa saja yang ingin
+                        mengekspresikan diri melalui wewangian.
+                        Kami percaya bahwa setiap individu memiliki
+                        karakter yang unik, dan parfum yang tepat dapat
+                        menjadi bagian dari identitas diri.
                     </p>
 
                     <p>
-                        From fresh and floral notes to warm and sweet
-                        aromas, Scentiva offers a variety of fragrances
-                        to accompany every mood, moment, and occasion.
+                        Mulai dari aroma segar dan bunga hingga
+                        keharuman hangat dan manis, Scentiva menawarkan
+                        beragam pilihan parfum untuk menemani setiap
+                        suasana hati, momen, dan kesempatan.
                     </p>
                 </div>
 
@@ -341,11 +340,11 @@
 
             <div class="text-center mb-5">
                 <p class="section-label text-uppercase">
-                    The Scentiva Experience
+                    Pengalaman Scentiva
                 </p>
 
                 <h2 class="text-uppercase mt-3">
-                    Why Choose Scentiva?
+                    Mengapa Memilih Scentiva?
                 </h2>
             </div>
 
@@ -355,28 +354,28 @@
 
                     <div class="feature-item text-center">
                         <div class="feature-number">01</div>
-                        <h5>Unique Fragrances</h5>
+                        <h5>Aroma yang Unik</h5>
                         <p>
-                            Discover different fragrance characters
-                            that reflect your personal style.
+                            Temukan berbagai karakter aroma yang
+                            mencerminkan gaya dan kepribadianmu.
                         </p>
                     </div>
 
                     <div class="feature-item text-center">
                         <div class="feature-number">02</div>
-                        <h5>Elegant Collection</h5>
+                        <h5>Koleksi yang Elegan</h5>
                         <p>
-                            Explore carefully selected scents for
-                            various moods and occasions.
+                            Jelajahi pilihan aroma yang dipilih dengan
+                            cermat untuk berbagai suasana dan kesempatan.
                         </p>
                     </div>
 
                     <div class="feature-item text-center">
                         <div class="feature-number">03</div>
-                        <h5>Various Sizes</h5>
+                        <h5>Beragam Ukuran</h5>
                         <p>
-                            Choose from 30 ml, 50 ml, and 100 ml
-                            according to your needs.
+                            Pilih ukuran 30 ml, 50 ml, dan 100 ml
+                            sesuai dengan kebutuhanmu.
                         </p>
                     </div>
 
@@ -384,7 +383,7 @@
 
                 <div class="col-lg-4 text-center">
                     <img src="images/single-image1.png"
-                        alt="Scentiva Perfume"
+                        alt="Parfum Scentiva"
                         class="overview-image">
                 </div>
 
@@ -392,28 +391,28 @@
 
                     <div class="feature-item text-center">
                         <div class="feature-number">04</div>
-                        <h5>Personalized Recommendation</h5>
+                        <h5>Rekomendasi Personal</h5>
                         <p>
-                            Find a fragrance that suits your preferences
-                            through our recommendation feature.
+                            Temukan aroma yang sesuai dengan seleramu
+                            melalui fitur rekomendasi kami.
                         </p>
                     </div>
 
                     <div class="feature-item text-center">
                         <div class="feature-number">05</div>
-                        <h5>Easy Ordering</h5>
+                        <h5>Pemesanan Mudah</h5>
                         <p>
-                            Enjoy a simple and convenient perfume
-                            ordering experience.
+                            Nikmati pengalaman pemesanan parfum
+                            yang sederhana dan praktis.
                         </p>
                     </div>
 
                     <div class="feature-item text-center">
                         <div class="feature-number">06</div>
-                        <h5>For Every Moment</h5>
+                        <h5>Untuk Setiap Momen</h5>
                         <p>
-                            Find the perfect fragrance for everyday
-                            activities and special occasions.
+                            Temukan aroma yang tepat untuk aktivitas
+                            sehari-hari maupun acara istimewa.
                         </p>
                     </div>
 
@@ -430,21 +429,22 @@
 
                 <div class="col-lg-9 text-center">
                     <p class="section-label text-uppercase">
-                        Find Your Perfect Fragrance
+                        Temukan Aroma yang Tepat Untukmu
                     </p>
 
                     <h2 class="text-uppercase mt-3 mb-4">
-                        A Scent For Every Story
+                        Aroma untuk Setiap Cerita
                     </h2>
 
                     <p class="mb-4">
-                        Every person has a unique story, and every story
-                        deserves a special fragrance. Explore our collection
-                        and discover the scent that feels truly yours.
+                        Setiap orang memiliki cerita yang unik, dan
+                        setiap cerita layak memiliki aroma istimewa.
+                        Jelajahi koleksi kami dan temukan aroma yang
+                        benar-benar menggambarkan dirimu.
                     </p>
 
                     <a href="products.php" class="btn btn-scentiva">
-                        Explore Our Collection
+                        Jelajahi Koleksi Kami
                     </a>
                 </div>
 
@@ -455,7 +455,7 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>© 2026 Scentiva. Discover Your Signature Scent.</p>
+            <p>© 2026 SCENTIVA — Discover Your Signature Scent.</p>
         </div>
     </footer>
 
