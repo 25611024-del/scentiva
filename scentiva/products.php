@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <title>Products | SCENTIVA</title>
@@ -263,11 +263,11 @@
 
             <p class="subtitle mb-3">SCENTIVA SIGNATURE COLLECTION</p>
 
-            <h1>Our Perfume Collection</h1>
+            <h1>Koleksi Parfum Kami</h1>
 
             <p class="description mt-3">
-                Discover fragrances that express your personality
-                and make every moment unforgettable.
+                Temukan berbagai aroma yang mencerminkan kepribadianmu
+                dan menjadikan setiap momen lebih berkesan.
             </p>
 
         </div>
@@ -279,11 +279,11 @@
 
             <div class="catalog-heading text-center mb-5">
                 <h2 class="display-4 text-uppercase">
-                    Find Your Signature Scent
+                    Temukan Aroma Khas Dirimu
                 </h2>
 
                 <p class="fs-5 mt-3">
-                    Six unique fragrances, created for every personality.
+                    Enam pilihan aroma unik untuk setiap kepribadian.
                 </p>
             </div>
 
@@ -306,7 +306,7 @@
                             <p>100 ml — Rp180.000</p>
                         </div>
 
-                        <a href="order.php" class="order-link">Order Now</a>
+                        <a href="order.php" class="order-link">Pesan Sekarang</a>
 
                     </div>
                 </div>
@@ -328,7 +328,7 @@
                             <p>100 ml — Rp180.000</p>
                         </div>
 
-                        <a href="order.php" class="order-link">Order Now</a>
+                        <a href="order.php" class="order-link">Pesan Sekarang</a>
 
                     </div>
                 </div>
@@ -350,7 +350,7 @@
                             <p>100 ml — Rp195.000</p>
                         </div>
 
-                        <a href="order.php" class="order-link">Order Now</a>
+                        <a href="order.php" class="order-link">Pesan Sekarang</a>
 
                     </div>
                 </div>
@@ -372,7 +372,7 @@
                             <p>100 ml — Rp180.000</p>
                         </div>
 
-                        <a href="order.php" class="order-link">Order Now</a>
+                        <a href="order.php" class="order-link">Pesan Sekarang</a>
 
                     </div>
                 </div>
@@ -394,7 +394,7 @@
                             <p>100 ml — Rp190.000</p>
                         </div>
 
-                        <a href="order.php" class="order-link">Order Now</a>
+                        <a href="order.php" class="order-link">Pesan Sekarang</a>
 
                     </div>
                 </div>
@@ -416,7 +416,7 @@
                             <p>100 ml — Rp195.000</p>
                         </div>
 
-                        <a href="order.php" class="order-link">Order Now</a>
+                        <a href="order.php" class="order-link">Pesan Sekarang</a>
 
                     </div>
                 </div>
@@ -427,7 +427,7 @@
 
     <!-- Footer -->
     <div class="footer-bottom text-center py-4">
-        <p>© 2026 SCENTIVA. Discover Your Signature Scent.</p>
+        <p>© 2026 SCENTIVA — Discover Your Signature Scent.</p>
     </div>
 
     <!-- Scripts -->
