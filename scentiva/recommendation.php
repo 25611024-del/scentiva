@@ -6,42 +6,42 @@ $perfumes = [
         "category" => "Floral",
         "image" => "images/product-item1.jpg",
         "prices" => ["30 ml" => 75000, "50 ml" => 110000, "100 ml" => 180000],
-        "description" => "A soft floral fragrance that brings an elegant and feminine touch."
+        "description" => "Aroma bunga yang lembut dengan sentuhan elegan dan feminin."
     ],
     [
         "name" => "Fruity Bliss",
         "category" => "Fruity",
         "image" => "images/product-item2.jpg",
         "prices" => ["30 ml" => 75000, "50 ml" => 110000, "100 ml" => 180000],
-        "description" => "A refreshing fruity scent that feels cheerful and full of energy."
+        "description" => "Aroma buah yang menyegarkan, ceria, dan penuh energi."
     ],
     [
         "name" => "Woody Essence",
         "category" => "Woody",
         "image" => "images/product-item3.jpg",
         "prices" => ["30 ml" => 85000, "50 ml" => 125000, "100 ml" => 195000],
-        "description" => "A warm woody fragrance with a sophisticated character."
+        "description" => "Aroma kayu yang hangat dengan karakter elegan dan berkelas."
     ],
     [
         "name" => "Ocean Breeze",
         "category" => "Fresh",
         "image" => "images/product-item4.jpg",
         "prices" => ["30 ml" => 75000, "50 ml" => 110000, "100 ml" => 180000],
-        "description" => "A clean and fresh scent inspired by the calming ocean breeze."
+        "description" => "Aroma segar dan bersih yang terinspirasi dari kesejukan angin laut."
     ],
     [
         "name" => "Vanilla Delight",
         "category" => "Sweet",
         "image" => "images/product-item5.jpg",
         "prices" => ["30 ml" => 80000, "50 ml" => 120000, "100 ml" => 190000],
-        "description" => "A sweet and comforting vanilla fragrance."
+        "description" => "Aroma vanila yang manis, lembut, dan memberikan kesan nyaman."
     ],
     [
         "name" => "Amber Mystique",
         "category" => "Oriental",
         "image" => "images/product-item6.jpg",
         "prices" => ["30 ml" => 85000, "50 ml" => 125000, "100 ml" => 195000],
-        "description" => "A rich oriental fragrance with a luxurious and mysterious character."
+        "description" => "Aroma oriental yang kaya dengan karakter mewah dan misterius."
     ]
 ];
 
@@ -79,7 +79,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <title>Recommendation | SCENTIVA</title>
@@ -114,7 +114,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
             color: var(--dark);
         }
 
-        /* Navbar disamakan dengan index.php dan products.php */
+        /* Navbar disamakan dengan halaman lainnya */
         .site-header {
             background-color: var(--ivory) !important;
             box-shadow: 0 2px 12px rgba(61, 53, 46, 0.06);
@@ -360,15 +360,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
         <div class="container">
 
             <p class="section-label text-uppercase">
-                Find Your Signature Scent
+                FIND YOUR SIGNATURE SCENT
             </p>
 
             <h1 class="text-uppercase mt-3 mb-3">
-                Perfume Recommendation
+                Rekomendasi Parfum
             </h1>
 
             <p class="mb-0">
-                Let us help you discover a fragrance that matches your style.
+                Temukan aroma yang sesuai dengan gaya dan kepribadianmu.
             </p>
 
         </div>
@@ -385,15 +385,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
 
                         <div class="text-center mb-5">
                             <p class="section-label text-uppercase">
-                                Your Fragrance Preferences
+                                PREFERENSI AROMA
                             </p>
 
                             <h2 class="text-uppercase mt-2">
-                                Find Your Perfect Match
+                                Temukan Parfum yang Tepat
                             </h2>
 
                             <p class="text-muted mt-3">
-                                Complete the selections below to get your perfume recommendation.
+                                Isi pilihan berikut untuk mendapatkan rekomendasi parfum yang sesuai dengan keinginan dan anggaranmu.
                             </p>
                         </div>
 
@@ -402,12 +402,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                             <!-- Fragrance Category -->
                             <div class="mb-4">
                                 <label for="category" class="form-label">
-                                    Fragrance Category
+                                    Kategori Aroma
                                 </label>
 
                                 <select name="category" id="category" class="form-select" required>
                                     <option value="" selected disabled hidden>
-                                        Choose fragrance category
+                                        Pilih kategori aroma
                                     </option>
 
                                     <?php foreach ($categories as $category): ?>
@@ -422,12 +422,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                             <!-- Perfume Size -->
                             <div class="mb-4">
                                 <label for="size" class="form-label">
-                                    Perfume Size
+                                    Ukuran Parfum
                                 </label>
 
                                 <select name="size" id="size" class="form-select" required>
                                     <option value="" selected disabled hidden>
-                                        Choose perfume size
+                                        Pilih ukuran parfum
                                     </option>
 
                                     <?php foreach ($sizes as $size): ?>
@@ -442,32 +442,32 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                             <!-- Budget -->
                             <div class="mb-4">
                                 <label for="budget" class="form-label">
-                                    Your Budget
+                                    Anggaran Kamu
                                 </label>
 
                                 <select name="budget" id="budget" class="form-select" required>
                                     <option value="" selected disabled hidden>
-                                        Choose your budget
+                                        Pilih anggaran
                                     </option>
 
                                     <option value="100000"
                                         <?= $selectedBudget == "100000" ? "selected" : "" ?>>
-                                        Under Rp100.000
+                                        Di bawah Rp100.000
                                     </option>
 
                                     <option value="125000"
                                         <?= $selectedBudget == "125000" ? "selected" : "" ?>>
-                                        Under Rp125.000
+                                        Di bawah Rp125.000
                                     </option>
 
                                     <option value="150000"
                                         <?= $selectedBudget == "150000" ? "selected" : "" ?>>
-                                        Under Rp150.000
+                                        Di bawah Rp150.000
                                     </option>
 
                                     <option value="200000"
                                         <?= $selectedBudget == "200000" ? "selected" : "" ?>>
-                                        Under Rp200.000
+                                        Di bawah Rp200.000
                                     </option>
                                 </select>
                             </div>
@@ -475,7 +475,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                             <!-- Submit Button -->
                             <div class="text-center mt-5">
                                 <button type="submit" name="recommend" class="btn btn-scentiva">
-                                    Find My Perfume
+                                    Temukan Rekomendasi
                                 </button>
                             </div>
 
@@ -492,11 +492,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
 
                     <div class="text-center mb-4">
                         <p class="section-label text-uppercase">
-                            Your Scent Match
+                            AROMA PILIHANMU
                         </p>
 
                         <h2 class="text-uppercase mt-2">
-                            Recommendation Result
+                            Hasil Rekomendasi
                         </h2>
                     </div>
 
@@ -528,7 +528,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                                         </p>
 
                                         <p class="mb-2">
-                                            Size:
+                                            Ukuran:
                                             <strong>
                                                 <?= htmlspecialchars($selectedSize) ?>
                                             </strong>
@@ -544,7 +544,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                                         </p>
 
                                         <a href="order.php" class="btn btn-scentiva">
-                                            Order Now
+                                            Pesan Sekarang
                                         </a>
 
                                     </div>
@@ -558,12 +558,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
                         <div class="no-result">
 
                             <h4 class="text-uppercase mb-3">
-                                No Matching Perfume Found
+                                Parfum Tidak Ditemukan
                             </h4>
 
                             <p class="text-muted mb-0">
-                                Sorry, the selected perfume size is above your budget.
-                                Please try choosing a smaller size or a higher budget.
+                                Maaf, ukuran parfum yang kamu pilih melebihi anggaran yang tersedia.
+                                Silakan pilih ukuran yang lebih kecil atau sesuaikan anggaranmu.
                             </p>
 
                         </div>
@@ -579,7 +579,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["recommend"])) {
 
     <!-- Footer -->
     <div class="footer-bottom text-center py-4">
-        <p>© 2026 SCENTIVA. Discover Your Signature Scent.</p>
+        <p>© 2026 SCENTIVA — Discover Your Signature Scent.</p>
     </div>
 
     <!-- JavaScript -->
